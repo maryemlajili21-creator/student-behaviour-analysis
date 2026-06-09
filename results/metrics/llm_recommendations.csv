@@ -1,0 +1,21 @@
+Profile,CognitiveState,Discomfort,StressState,Activity,StepCount,Recommendation
+Student A - Focused & Active,Attentive,Low Discomfort,Normal,Walking,1200,"STATE SUMMARY     : The student is physically active and in a balanced physiological state, well-suited for learning.
+NOTIFICATION      : Good physical and mental balance. Continue with current learning pace.
+CONTENT ADJUSTMENT: Maintain current VR content difficulty and pacing, the student is fully engaged.
+NEXT SESSION TIP  : The student performed well, next session can introduce more advanced or longer VR modules."
+"Student B - Disengaged, Stressed & Sedentary",Mind Wandering,High Discomfort,Stressed,Resting,20,"STATE SUMMARY     : The student is physiologically stressed and nearly inactive, indicating possible fatigue or anxiety.
+NOTIFICATION      : High stress detected. Take a 5-minute break and do light stretching now.
+CONTENT ADJUSTMENT: End the VR session immediately, discomfort is likely causing the loss of attention.
+NEXT SESSION TIP  : Schedule the next session after adequate rest with a shorter duration and more frequent breaks."
+Student C - Engaged but Mildly Uncomfortable,Engaged,Moderate Discomfort,Normal,Running,4500,"STATE SUMMARY     : The student is physically active and in a balanced physiological state, well-suited for learning.
+NOTIFICATION      : Good physical and mental balance. Continue with current learning pace.
+CONTENT ADJUSTMENT: Keep content complexity steady and monitor discomfort before introducing new challenges.
+NEXT SESSION TIP  : Maintain a consistent session schedule and monitor biometrics for early stress signals."
+Student D - Distracted & Sedentary,Mind Wandering,Low Discomfort,Normal,Resting,50,"STATE SUMMARY     : The student is calm but sedentary, which may lead to reduced alertness over time.
+NOTIFICATION      : You have been inactive. Stand up and take a short walk before the next module.
+CONTENT ADJUSTMENT: Introduce an interactive VR activity or quiz to re-engage the distracted student.
+NEXT SESSION TIP  : Encourage light physical activity before the next session to improve alertness and focus."
+Student E - Focused but Stressed & Uncomfortable,Attentive,High Discomfort,Stressed,Walking,800,"STATE SUMMARY     : The student shows stress signals despite low physical activity, suggesting cognitive or emotional overload.
+NOTIFICATION      : Stress detected. Slow down, take 3 deep breaths, and reduce VR intensity.
+CONTENT ADJUSTMENT: Immediately reduce VR motion and transitions, switch to a static scene to retain focus.
+NEXT SESSION TIP  : Schedule the next session after adequate rest with a shorter duration and more frequent breaks."
